@@ -45,10 +45,12 @@ website:
         - crs.qmd
         - spatial.qmd
         - isochrone.qmd
-  #      - layout.qmd
+        - layout.qmd
+        - thematic mapping.qmd
+
   #      - service-provision.qmd
   #      - geoportal.qmd
-  #      - thematic mapping.qmd
+
   #      - georeferencing.qmd
   
   
