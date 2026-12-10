@@ -19,8 +19,8 @@ website:
       - sidebar:practice
       - href: homework.qmd
         text: Домашнее задание
-  #    - href: exam.qmd
-  #      text: Экзамен
+      - href: exam.qmd
+        text: Экзамен
      
     right: 
       - href: https://t.me/geomess

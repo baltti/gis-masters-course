@@ -161,6 +161,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./homework.html"> 
 <span class="menu-text">Домашнее задание</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./exam.html"> 
+<span class="menu-text">Экзамен</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
@@ -280,7 +284,8 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#пространственное-агрегирование" id="toc-пространственное-агрегирование" class="nav-link" data-scroll-target="#пространственное-агрегирование">Пространственное агрегирование</a>
   <ul class="collapse">
-  <li><a href="#расчет-количества-доступных-школ" id="toc-расчет-количества-доступных-школ" class="nav-link" data-scroll-target="#расчет-количества-доступных-школ">Расчет количества доступных школ</a></li>
+  <li><a href="#панель-инструментов-анализа" id="toc-панель-инструментов-анализа" class="nav-link" data-scroll-target="#панель-инструментов-анализа">Панель инструментов анализа</a></li>
+  <li><a href="#функция-агрегирования" id="toc-функция-агрегирования" class="nav-link" data-scroll-target="#функция-агрегирования">Функция агрегирования</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -629,8 +634,102 @@ ul.task-list li input[type="checkbox"] {
 <p>Сводка позволяет получить не просто значение атрибута, а его статистическую сводку (среднее, медиану, максимальное и минимальное значения и прочее).</p>
 </div>
 </div>
-<section id="расчет-количества-доступных-школ" class="level2">
-<h2 class="anchored" data-anchor-id="расчет-количества-доступных-школ">Расчет количества доступных школ</h2>
+<section id="панель-инструментов-анализа" class="level2">
+<h2 class="anchored" data-anchor-id="панель-инструментов-анализа">Панель инструментов анализа</h2>
+<p>Как уже упоминалось выше для пространственного агрегирования вы можете воспользоваться функцией <em>Объединение атрибутов по расположению (сводка</em>).</p>
+<p>Для примера рассчитаем какое количество школ доступно для каждого из зданий, то есть в какое число буферных зон попадает каждое здание.</p>
+<p>В качестве первого слоя необходимо указать тот, к которому будет происходить присоединение новых атрибутов. В нашем случае это здания.</p>
+<p>Далее следует выбрать, какой слой будет использоваться для присоединения атрибутов и расчета сводного показателя (или показателей). Кроме того необходимо указать тип геометрического предиката или то, как объекты первого слоя расположены по отношению к объектам второго слоя.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+На заметку
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>В данном случае не обязательно, чтобы оба слоя были в одной системе координат, вы можете использовать слои в разных системах.</p>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-3062862278.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="1000"></p>
+</figure>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+На заметку
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Геометрические предикаты показывают пространственные отношения между объектами<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-1413833587.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="776"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-3448253562.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="776"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-23097189.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="776"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-2097404550.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="776"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-1739071462.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="776"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-3024917096.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="776"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-4157359843.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="776"></p>
+</figure>
+</div>
+<p>Обобщить их можно следующим образом:</p>
+<p><img src="images/clipboard-20884499.png" class="img-fluid"><br>
+</p>
+</div>
+</div>
+<p>В том случае, если вам необходим расчет конкретного атрибута и сводного показателя, следует выбрать их в соответствующих пунктах параметров. В противном случае программа рассчитает для вас все возможные показатели для всех возможных атрибутов (в тех случаях, где это технически возможно, например, для строковых атрибутов расчеты осуществляться не будут).</p>
+<p>Нам необходимо подсчитать количество объектов, поэтому в качестве атрибута выберем идентификатор (<em>osm_id</em>), а в качестве сводки количество. В данном случае не очень принципиально использовать атрибут, который имеет только уникальные значения, можете взять другой.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-3617006123.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="900"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-2568417877.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="900"></p>
+</figure>
+</div>
+<p>В новом слое вы получите атрибут, который будет содержать рассчитанные значения. В моем случае это атрибут <em>osm_id_count</em>, где первая часть имени - название исходного атрибута, а после нижнего подчеркивания - название рассчитаваемой сводки.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-2274860389.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="1000"></p>
+</figure>
+</div>
+</section>
+<section id="функция-агрегирования" class="level2">
+<h2 class="anchored" data-anchor-id="функция-агрегирования">Функция агрегирования</h2>
 <p>Рассчитаем число доступных школ для каждого из наших зданий с использованием выражения агрегирования.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -651,7 +750,13 @@ ul.task-list li input[type="checkbox"] {
 </section>
 </section>
 
-</main> <!-- /main -->
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Сноски</h2>
+
+<ol>
+<li id="fn1"><p>Типы пространственных отношений <a href="https://fishy-bottle-aa2.notion.site/1bcf188baff3804c9c26f59995850700" class="uri">https://fishy-bottle-aa2.notion.site/1bcf188baff3804c9c26f59995850700</a><a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
